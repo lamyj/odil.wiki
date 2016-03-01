@@ -17,7 +17,7 @@
           -D ICU_INCLUDE_DIR=/usr/local/Cellar/icu4c/${ICU_VERSION}/include \
           -D ICU_LIBRARY=/usr/local/Cellar/icu4c/${ICU_VERSION}/lib/libicuuc.dylib \
           ..
-          ninja
+        ninja
 
 * Make sure everything compiled correctly:
 
