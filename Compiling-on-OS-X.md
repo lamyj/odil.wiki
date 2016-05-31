@@ -1,7 +1,7 @@
 * Install [Homebrew](http://brew.sh/)
 * Install a few Homebrew packages: 
     
-        brew install boost boost-python dcmtk icu4c jsoncpp ninja pkg-config python
+        brew install boost boost-python dcmtk icu4c jsoncpp log4cpp ninja pkg-config python
 
 * Fetch the [latest stable version](https://github.com/lamyj/odil/releases), unzip it
 * From the source directory:
