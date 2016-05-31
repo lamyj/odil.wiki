@@ -8,7 +8,7 @@
 
         mkdir build
         cd build
-        export PKG_CONFIG_PATH=/usr/local/lib:/usr/local/opt/icu4c/lib/pkgconfig
+        export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig:/usr/local/opt/icu4c/lib/pkgconfig
         cmake -G Ninja \
             -D CMAKE_CXX_FLAGS="-std=c++11" \
             -D PYTHON_LIBRARY=/usr/local/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib \
