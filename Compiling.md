@@ -16,3 +16,4 @@ The compilation system is based on [CMake](https://cmake.org/), and the optional
 The following points try to summarize the different difficulties encountered while compiling Odil:
 * Odil uses C++11: some compilers default to C++98 and so must be explicitely switched to C++11 (or C++0x for the oldest ones)
 * The path to JSONCpp must contain `json/json.h`, and not directly `json.h`. For example, on Ubuntu 14.04, this path must be `/usr/include/jsoncpp` and not `/usr/include/jsoncpp/json`
+* Compiling the Python wrappers when multiple versions of Python and/or Boost Python are installed requires [[additional care|Compiling-wrappers-for-multiple-versions-of-Python]]
