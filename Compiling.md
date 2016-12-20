@@ -1,5 +1,6 @@
 These are generic compilation information. For more precise instructions, refer to the dedicated page of your system:
 * [[OS X|Compiling-on-OS-X]]
+* [Debian, Ubuntu](Compiling-on-Debian-or-Ubuntu)
 
 Odil has the following mandatory dependencies:
 * [Boost ASIO](http://www.boost.org/doc/libs/release/libs/asio/) and [Boost Filesystem](http://www.boost.org/doc/libs/release/libs/asio/)
